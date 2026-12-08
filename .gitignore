@@ -1,0 +1,12 @@
+# build artefacts - do gitu nepatří (varianta A)
+dist/
+build/
+*.spec
+_internal/
+__pycache__/
+*.pyc
+
+# runtime data
+soliter.txt
+soliter-spool.jsonl
+soliter-error.log
